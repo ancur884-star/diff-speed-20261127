@@ -1,0 +1,16 @@
+[package]
+name = "diff-wasm"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "diff_solver"
+path = "src/solver.rs"
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
